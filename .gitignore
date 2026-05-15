@@ -1,0 +1,48 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments (must NEVER be committed)
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ── Project data ──────────────────────────────────────────────
+# The SQLite database holds per-deployment data and must not ship
+# with the source tree.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Backup downloads users may keep next to the app
+mouse_tracker_backup_*.db
+backup/
+
+# Streamlit local cache
+.streamlit/secrets.toml
+
+# ── IDE / editors ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS noise ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
